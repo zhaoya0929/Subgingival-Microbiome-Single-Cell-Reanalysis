@@ -14,8 +14,8 @@ sensitivity analyses.
 
 The original study was published in *Cell Host & Microbe* (2026).
 
--   **Original publication:** [DOI:
-    10.1016/j.chom.2026.01.017](https://doi.org/10.1016/j.chom.2026.01.017)
+-   **Original publication:**
+    [10.1016/j.chom.2026.01.017](https://doi.org/10.1016/j.chom.2026.01.017)
 -   **Processed data:**
     [Figshare](https://figshare.com/s/867dbfdd7997e78d6e71)
 -   **Original authors' code:**
@@ -63,8 +63,11 @@ Detailed instructions are provided in `docs/`.
 
 ## Citation
 
-If you use this repository, please cite the original study and
-acknowledge this independent reanalysis repository.
+If you use this repository, please cite the original study and this
+independent reanalysis repository.
 
-Repository:
-https://github.com/zhaoya0929/Subgingival-Microbiome-Single-Cell-Reanalysis
+-   **Original study:** https://doi.org/10.1016/j.chom.2026.01.017
+-   **Repository:**
+    https://github.com/zhaoya0929/Subgingival-Microbiome-Single-Cell-Reanalysis
+-   **Archived release (v1.0.0):**
+    https://doi.org/10.5281/zenodo.25553812
