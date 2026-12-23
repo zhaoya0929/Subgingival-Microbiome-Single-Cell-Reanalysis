@@ -1,0 +1,74 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+total cells:  30605 
+number of species:  5 
+number of samples:  16 
+
+16 barcode files extracted.
+
+Matching sample: HC1 
+Seurat cells: 1169 ; matched: 1169 ; match rate: 100 %
+
+Matching sample: HC2 
+Seurat cells: 410 ; matched: 410 ; match rate: 100 %
+
+Matching sample: HC3 
+Seurat cells: 7431 ; matched: 7431 ; match rate: 100 %
+
+Matching sample: HC4 
+Seurat cells: 902 ; matched: 902 ; match rate: 100 %
+
+Matching sample: HC5 
+Seurat cells: 2523 ; matched: 2523 ; match rate: 100 %
+
+Matching sample: HC6 
+Seurat cells: 1990 ; matched: 1990 ; match rate: 100 %
+
+Matching sample: HC7 
+Seurat cells: 3328 ; matched: 3328 ; match rate: 100 %
+
+Matching sample: HC8 
+Seurat cells: 1328 ; matched: 1328 ; match rate: 100 %
+
+Matching sample: Pd1 
+Seurat cells: 1190 ; matched: 1190 ; match rate: 100 %
+
+Matching sample: Pd2 
+Seurat cells: 1498 ; matched: 1498 ; match rate: 100 %
+
+Matching sample: Pd3 
+Seurat cells: 1888 ; matched: 1888 ; match rate: 100 %
+
+Matching sample: Pd4 
+Seurat cells: 621 ; matched: 621 ; match rate: 100 %
+
+Matching sample: Pd5 
+Seurat cells: 3338 ; matched: 3338 ; match rate: 100 %
+
+Matching sample: Pd6 
+Seurat cells: 1077 ; matched: 1077 ; match rate: 100 %
+
+Matching sample: Pd7 
+Seurat cells: 1275 ; matched: 1275 ; match rate: 100 %
+
+Matching sample: Pd8 
+Seurat cells: 637 ; matched: 637 ; match rate: 100 %
+
+========================================
+Barcode cross-matching complete
+========================================
+       species Seurat_cells matched_cells unmatched_cells match_rate_percent
+1  L.mirabilis        12919         12919               0                100
+2   N.elongata         5204          5204               0                100
+3 P.gingivalis         4024          4024               0                100
+4 P.intermedia         6778          6778               0                100
+5  T.denticola         1680          1680               0                100
+
+matching results saved to: 
+ <RESULT_DIR>/06_Barcode_Matching 
+
+No matrix.mtx.gz files were read in this run.
+Original RDS and archive were not modified.

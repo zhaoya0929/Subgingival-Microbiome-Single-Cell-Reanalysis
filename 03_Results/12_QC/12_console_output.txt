@@ -1,0 +1,27 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+QC complete
+sample-subcluster combinations: 79 
+combinations with fewer than 10 cells: 26 
+combinations with fewer than 20 cells: 42 
+                   subcluster HC_samples Pd_samples HC_cells Pd_cells
+1     Nicotinamide metabolism          7          4      420      169
+2      Translation regulation          7          3     1505       58
+3         Signal transduction          7          4      265       48
+4          Twitching motility          7          3     1259      478
+5 Polysaccharides degradation          7          3      205       16
+6         Antioxidant defense          7          3      107       36
+7            Binding-effector          6          1      233        4
+8               Cell adhesion          7          3      340       61
+  HC_median_cells Pd_median_cells
+1            25.0            46.0
+2            45.0            11.0
+3            15.0            13.5
+4           162.0           194.0
+5             8.0             6.0
+6            11.0            15.0
+7             8.5             4.0
+8            12.0            14.0

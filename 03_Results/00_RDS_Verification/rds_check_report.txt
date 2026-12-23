@@ -1,0 +1,89 @@
+========== SUBGINGIVAL N.elongata.rds check report ==========
+Check time: 2026-12-22 18:23:25 
+File path: <DATA_DIR>/N.elongata.rds 
+File size (GB): 0.257 
+
+--- 1. read object ---
+Object class: Seurat 
+Object dimensions (genes x cells): 4794 x 5204 
+
+--- 2. meta.data column names ---
+orig.ident
+nCount_RNA
+nFeature_RNA
+species_info
+group
+nCount_SCT
+nFeature_SCT
+SCT_snn_res.0.4
+seurat_clusters
+BC
+celltype
+SCT_snn_res.0.35
+celltype_sub 
+
+--- 3. first 6 rows of meta.data ---
+                         orig.ident nCount_RNA nFeature_RNA       species_info
+HC1_AACCGCGACCCAATCGGCAG        HC1        254          183 Neisseria elongata
+HC1_AACCGGATGAGGCAGGATAT        HC1        141          100 Neisseria elongata
+HC1_AACGAACCTAGTATCGCAGG        HC1         85           54 Neisseria elongata
+HC1_AACGACCTCACGCCTGCAGG        HC1        178          102 Neisseria elongata
+HC1_AACGACGAAGGCAGGGATAT        HC1        194          124 Neisseria elongata
+HC1_AACTCAGAACCTACGGATGA        HC1        214          131 Neisseria elongata
+                         group nCount_SCT nFeature_SCT SCT_snn_res.0.4
+HC1_AACCGCGACCCAATCGGCAG    HC        234          171               4
+HC1_AACCGGATGAGGCAGGATAT    HC        159           92              12
+HC1_AACGAACCTAGTATCGCAGG    HC        154           58               1
+HC1_AACGACCTCACGCCTGCAGG    HC        184          100               3
+HC1_AACGACGAAGGCAGGGATAT    HC        194          121               3
+HC1_AACTCAGAACCTACGGATGA    HC        213          131               3
+                         seurat_clusters                       BC
+HC1_AACCGCGACCCAATCGGCAG               2 HC1_AACCGCGACCCAATCGGCAG
+HC1_AACCGGATGAGGCAGGATAT               2 HC1_AACCGGATGAGGCAGGATAT
+HC1_AACGAACCTAGTATCGCAGG               1 HC1_AACGAACCTAGTATCGCAGG
+HC1_AACGACCTCACGCCTGCAGG               4 HC1_AACGACCTCACGCCTGCAGG
+HC1_AACGACGAAGGCAGGGATAT               0 HC1_AACGACGAAGGCAGGGATAT
+HC1_AACTCAGAACCTACGGATGA               0 HC1_AACTCAGAACCTACGGATGA
+                                                     celltype SCT_snn_res.0.35
+HC1_AACCGCGACCCAATCGGCAG                       Adhesive cells                2
+HC1_AACCGGATGAGGCAGGATAT Anaerobic ferredoxin-utilizing cells                2
+HC1_AACGAACCTAGTATCGCAGG                   Transposase+ cells                1
+HC1_AACGACCTCACGCCTGCAGG                       Adhesive cells                4
+HC1_AACGACGAAGGCAGGGATAT                       Adhesive cells                0
+HC1_AACTCAGAACCTACGGATGA                       Adhesive cells                0
+                                    celltype_sub
+HC1_AACCGCGACCCAATCGGCAG Nicotinamide metabolism
+HC1_AACCGGATGAGGCAGGATAT Nicotinamide metabolism
+HC1_AACGAACCTAGTATCGCAGG  Translation regulation
+HC1_AACGACCTCACGCCTGCAGG     Signal transduction
+HC1_AACGACGAAGGCAGGGATAT      Twitching motility
+HC1_AACTCAGAACCTACGGATGA      Twitching motility
+
+--- 4. key group summary ---
+
+[orig.ident] levels:11
+
+ HC1  HC2  HC3  HC4  HC5  HC6  HC7  HC8  Pd1  Pd2  Pd3  Pd4  Pd5  Pd6  Pd7  Pd8 
+ 277   95 1753    0  119  512 1409  169  433   53  319    0    0    0    0   65 
+
+[group] levels:2
+
+  HC   Pd 
+4334  870 
+
+[celltype_sub] levels:8
+
+         Twitching motility      Translation regulation 
+                       1737                        1563 
+    Nicotinamide metabolism               Cell adhesion 
+                        589                         401 
+        Signal transduction            Binding-effector 
+                        313                         237 
+Polysaccharides degradation         Antioxidant defense 
+                        221                         143 
+
+--- 5. assays and dimensionality reductions ---
+Assays: RNA, SCT 
+Reductions: pca, harmony, umap 
+Default assay: RNA 
+Active identities: 2, 1, 4, 0, 6, 7, 5, 3 

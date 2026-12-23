@@ -1,0 +1,17 @@
+"group","celltype_sub","n_cells","total_cells","proportion"
+"HC","Twitching motility",1259,4334,0.290493770189202
+"HC","Translation regulation",1505,4334,0.347254268574066
+"HC","Nicotinamide metabolism",420,4334,0.0969081679741578
+"HC","Cell adhesion",340,4334,0.0784494693124135
+"HC","Signal transduction",265,4334,0.0611444393170281
+"HC","Binding-effector",233,4334,0.0537609598523304
+"HC","Polysaccharides degradation",205,4334,0.0473004153207199
+"HC","Antioxidant defense",107,4334,0.0246885094600831
+"Pd","Twitching motility",478,870,0.549425287356322
+"Pd","Translation regulation",58,870,0.0666666666666667
+"Pd","Nicotinamide metabolism",169,870,0.194252873563218
+"Pd","Cell adhesion",61,870,0.0701149425287356
+"Pd","Signal transduction",48,870,0.0551724137931034
+"Pd","Binding-effector",4,870,0.00459770114942529
+"Pd","Polysaccharides degradation",16,870,0.0183908045977011
+"Pd","Antioxidant defense",36,870,0.0413793103448276

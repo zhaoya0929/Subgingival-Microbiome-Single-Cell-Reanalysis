@@ -1,0 +1,82 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+
+========== HC1 ==========
+number of features: 10652 
+number of barcodes: 9151 
+
+first 10 feature rows:
+        V1   V2              V3
+1  COG0001 HemL Gene Expression
+2  COG0002 ArgC Gene Expression
+3  COG0003 ArsA Gene Expression
+4  COG0004 AmtB Gene Expression
+5  COG0005 XapA Gene Expression
+6  COG0006 PepP Gene Expression
+7  COG0007 CysG Gene Expression
+8  COG0008 GlnS Gene Expression
+9  COG0009 TsaC Gene Expression
+10 COG0010 SpeB Gene Expression
+
+first 10 barcodes:
+ [1] "AACCGACCTAGCTCTGATAT" "AACCGACGATCGCAAGATGA" "AACCGACGATGAGTCGGCAG"
+ [4] "AACCGACGATGCAACGCAGG" "AACCGACGATGGAGCGCGAA" "AACCGACGATGGTAAGTAAT"
+ [7] "AACCGACTAAGCGAAGTAAT" "AACCGACTCGGCGGTGATAT" "AACCGACTTCCAACTGATGA"
+[10] "AACCGACTTCGTAGAGCAGG"
+
+barcodes unique: TRUE 
+
+========== HC4 ==========
+number of features: 10151 
+number of barcodes: 6715 
+
+first 10 feature rows:
+        V1   V2              V3
+1  COG0001 HemL Gene Expression
+2  COG0002 ArgC Gene Expression
+3  COG0003 ArsA Gene Expression
+4  COG0004 AmtB Gene Expression
+5  COG0005 XapA Gene Expression
+6  COG0006 PepP Gene Expression
+7  COG0007 CysG Gene Expression
+8  COG0008 GlnS Gene Expression
+9  COG0009 TsaC Gene Expression
+10 COG0010 SpeB Gene Expression
+
+first 10 barcodes:
+ [1] "AACCGACCTACAGCGGATAT" "AACCGACCTACCATAGATGA" "AACCGACCTAGCGAAGCAAC"
+ [4] "AACCGACTAAGCTCTGTAAT" "AACCGACTAAGGCGTGCAGG" "AACCGACTCGCTGGAGATGA"
+ [7] "AACCGAGAACCAGTTGGCGT" "AACCGAGAGTCCGCTGCAGG" "AACCGAGAGTCGATTGTAAT"
+[10] "AACCGAGCGGGAGTCGCAAC"
+
+barcodes unique: TRUE 
+
+========== Pd4 ==========
+number of features: 14464 
+number of barcodes: 8912 
+
+first 10 feature rows:
+        V1   V2              V3
+1  COG0001 HemL Gene Expression
+2  COG0002 ArgC Gene Expression
+3  COG0003 ArsA Gene Expression
+4  COG0004 AmtB Gene Expression
+5  COG0005 XapA Gene Expression
+6  COG0006 PepP Gene Expression
+7  COG0007 CysG Gene Expression
+8  COG0008 GlnS Gene Expression
+9  COG0009 TsaC Gene Expression
+10 COG0010 SpeB Gene Expression
+
+first 10 barcodes:
+ [1] "AACCGACCTACAATCGCTTGG" "AACCGACTAACTACGGATGAG" "AACCGACTTCGAGCTGCAGGC"
+ [4] "AACCGACTTCGAGCTGTAATC" "AACCGAGAACATTGGGTAATG" "AACCGAGAACGATATGATATG"
+ [7] "AACCGAGAACGCCTTGATATG" "AACCGAGAGTCAACTGATATA" "AACCGAGAGTCAACTGATGAA"
+[10] "AACCGAGAGTCAGTTGTAATC"
+
+barcodes unique: TRUE 
+
+Check complete; expression matrices were not extracted.

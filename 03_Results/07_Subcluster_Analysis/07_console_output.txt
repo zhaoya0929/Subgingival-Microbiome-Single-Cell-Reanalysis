@@ -1,0 +1,15 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300924 16.1     703348 37.6   506991 27.1
+Vcells 512523  4.0    8388608 64.0  1932716 14.8
+total cells:  30605 
+number of species:  5 
+number of samples:  16 
+duplicated barcodes:  0 
+
+Analysis complete!
+output directory:  <RESULT_DIR>/07_Subcluster_Analysis 

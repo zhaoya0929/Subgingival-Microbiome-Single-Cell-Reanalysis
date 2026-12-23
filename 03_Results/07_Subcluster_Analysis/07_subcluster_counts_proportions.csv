@@ -1,0 +1,380 @@
+"species_info","orig.ident","group","celltype_sub","subcluster_cells","total_cells","within_species_proportion"
+"Lautropia mirabilis","HC1","HC","Antioxidant defense",15,710,0.0211267605633803
+"Lautropia mirabilis","HC1","HC","Chitin glycan catabolism",57,710,0.0802816901408451
+"Lautropia mirabilis","HC1","HC","Energy metabolism",225,710,0.316901408450704
+"Lautropia mirabilis","HC1","HC","Hemicellulose pectin catabolism",364,710,0.512676056338028
+"Lautropia mirabilis","HC1","HC","Motility regulation",49,710,0.0690140845070423
+"Lautropia mirabilis","HC2","HC","Antioxidant defense",8,315,0.0253968253968254
+"Lautropia mirabilis","HC2","HC","Chitin glycan catabolism",14,315,0.0444444444444444
+"Lautropia mirabilis","HC2","HC","Energy metabolism",199,315,0.631746031746032
+"Lautropia mirabilis","HC2","HC","Hemicellulose pectin catabolism",80,315,0.253968253968254
+"Lautropia mirabilis","HC2","HC","Motility regulation",14,315,0.0444444444444444
+"Lautropia mirabilis","HC3","HC","Antioxidant defense",234,5510,0.0424682395644283
+"Lautropia mirabilis","HC3","HC","Chitin glycan catabolism",290,5510,0.0526315789473684
+"Lautropia mirabilis","HC3","HC","Energy metabolism",2729,5510,0.495281306715064
+"Lautropia mirabilis","HC3","HC","Hemicellulose pectin catabolism",1881,5510,0.341379310344828
+"Lautropia mirabilis","HC3","HC","Motility regulation",376,5510,0.0682395644283122
+"Lautropia mirabilis","HC4","HC","Antioxidant defense",65,786,0.0826972010178117
+"Lautropia mirabilis","HC4","HC","Chitin glycan catabolism",21,786,0.0267175572519084
+"Lautropia mirabilis","HC4","HC","Energy metabolism",559,786,0.711195928753181
+"Lautropia mirabilis","HC4","HC","Hemicellulose pectin catabolism",122,786,0.155216284987277
+"Lautropia mirabilis","HC4","HC","Motility regulation",19,786,0.0241730279898219
+"Lautropia mirabilis","HC5","HC","Antioxidant defense",33,1562,0.0211267605633803
+"Lautropia mirabilis","HC5","HC","Chitin glycan catabolism",81,1562,0.0518565941101152
+"Lautropia mirabilis","HC5","HC","Energy metabolism",1029,1562,0.658770806658131
+"Lautropia mirabilis","HC5","HC","Hemicellulose pectin catabolism",392,1562,0.250960307298335
+"Lautropia mirabilis","HC5","HC","Motility regulation",27,1562,0.0172855313700384
+"Lautropia mirabilis","HC6","HC","Antioxidant defense",11,235,0.0468085106382979
+"Lautropia mirabilis","HC6","HC","Chitin glycan catabolism",15,235,0.0638297872340425
+"Lautropia mirabilis","HC6","HC","Energy metabolism",151,235,0.642553191489362
+"Lautropia mirabilis","HC6","HC","Hemicellulose pectin catabolism",52,235,0.221276595744681
+"Lautropia mirabilis","HC6","HC","Motility regulation",6,235,0.025531914893617
+"Lautropia mirabilis","HC7","HC","Antioxidant defense",28,1836,0.0152505446623094
+"Lautropia mirabilis","HC7","HC","Chitin glycan catabolism",126,1836,0.0686274509803922
+"Lautropia mirabilis","HC7","HC","Energy metabolism",426,1836,0.23202614379085
+"Lautropia mirabilis","HC7","HC","Hemicellulose pectin catabolism",1184,1836,0.644880174291939
+"Lautropia mirabilis","HC7","HC","Motility regulation",72,1836,0.0392156862745098
+"Lautropia mirabilis","HC8","HC","Antioxidant defense",17,656,0.0259146341463415
+"Lautropia mirabilis","HC8","HC","Chitin glycan catabolism",19,656,0.0289634146341463
+"Lautropia mirabilis","HC8","HC","Energy metabolism",392,656,0.597560975609756
+"Lautropia mirabilis","HC8","HC","Hemicellulose pectin catabolism",188,656,0.286585365853659
+"Lautropia mirabilis","HC8","HC","Motility regulation",40,656,0.0609756097560976
+"Lautropia mirabilis","Pd1","Pd","Antioxidant defense",27,506,0.0533596837944664
+"Lautropia mirabilis","Pd1","Pd","Chitin glycan catabolism",14,506,0.0276679841897233
+"Lautropia mirabilis","Pd1","Pd","Energy metabolism",325,506,0.642292490118577
+"Lautropia mirabilis","Pd1","Pd","Hemicellulose pectin catabolism",125,506,0.24703557312253
+"Lautropia mirabilis","Pd1","Pd","Motility regulation",15,506,0.0296442687747036
+"Lautropia mirabilis","Pd2","Pd","Antioxidant defense",3,182,0.0164835164835165
+"Lautropia mirabilis","Pd2","Pd","Chitin glycan catabolism",5,182,0.0274725274725275
+"Lautropia mirabilis","Pd2","Pd","Energy metabolism",130,182,0.714285714285714
+"Lautropia mirabilis","Pd2","Pd","Hemicellulose pectin catabolism",36,182,0.197802197802198
+"Lautropia mirabilis","Pd2","Pd","Motility regulation",8,182,0.043956043956044
+"Lautropia mirabilis","Pd3","Pd","Antioxidant defense",2,280,0.00714285714285714
+"Lautropia mirabilis","Pd3","Pd","Chitin glycan catabolism",25,280,0.0892857142857143
+"Lautropia mirabilis","Pd3","Pd","Energy metabolism",155,280,0.553571428571429
+"Lautropia mirabilis","Pd3","Pd","Hemicellulose pectin catabolism",95,280,0.339285714285714
+"Lautropia mirabilis","Pd3","Pd","Motility regulation",3,280,0.0107142857142857
+"Lautropia mirabilis","Pd4","Pd","Antioxidant defense",10,204,0.0490196078431373
+"Lautropia mirabilis","Pd4","Pd","Chitin glycan catabolism",12,204,0.0588235294117647
+"Lautropia mirabilis","Pd4","Pd","Energy metabolism",110,204,0.53921568627451
+"Lautropia mirabilis","Pd4","Pd","Hemicellulose pectin catabolism",62,204,0.303921568627451
+"Lautropia mirabilis","Pd4","Pd","Motility regulation",10,204,0.0490196078431373
+"Lautropia mirabilis","Pd7","Pd","Antioxidant defense",6,137,0.0437956204379562
+"Lautropia mirabilis","Pd7","Pd","Chitin glycan catabolism",12,137,0.0875912408759124
+"Lautropia mirabilis","Pd7","Pd","Energy metabolism",70,137,0.510948905109489
+"Lautropia mirabilis","Pd7","Pd","Hemicellulose pectin catabolism",34,137,0.248175182481752
+"Lautropia mirabilis","Pd7","Pd","Motility regulation",15,137,0.109489051094891
+"Neisseria elongata","HC1","HC","Antioxidant defense",11,277,0.0397111913357401
+"Neisseria elongata","HC1","HC","Binding-effector",12,277,0.0433212996389892
+"Neisseria elongata","HC1","HC","Cell adhesion",1,277,0.0036101083032491
+"Neisseria elongata","HC1","HC","Nicotinamide metabolism",13,277,0.0469314079422383
+"Neisseria elongata","HC1","HC","Polysaccharides degradation",12,277,0.0433212996389892
+"Neisseria elongata","HC1","HC","Signal transduction",15,277,0.0541516245487365
+"Neisseria elongata","HC1","HC","Translation regulation",51,277,0.184115523465704
+"Neisseria elongata","HC1","HC","Twitching motility",162,277,0.584837545126354
+"Neisseria elongata","HC2","HC","Antioxidant defense",2,95,0.0210526315789474
+"Neisseria elongata","HC2","HC","Binding-effector",1,95,0.0105263157894737
+"Neisseria elongata","HC2","HC","Cell adhesion",6,95,0.0631578947368421
+"Neisseria elongata","HC2","HC","Nicotinamide metabolism",5,95,0.0526315789473684
+"Neisseria elongata","HC2","HC","Polysaccharides degradation",8,95,0.0842105263157895
+"Neisseria elongata","HC2","HC","Signal transduction",9,95,0.0947368421052632
+"Neisseria elongata","HC2","HC","Translation regulation",45,95,0.473684210526316
+"Neisseria elongata","HC2","HC","Twitching motility",19,95,0.2
+"Neisseria elongata","HC3","HC","Antioxidant defense",45,1753,0.0256702795208214
+"Neisseria elongata","HC3","HC","Binding-effector",0,1753,0
+"Neisseria elongata","HC3","HC","Cell adhesion",277,1753,0.158014831717056
+"Neisseria elongata","HC3","HC","Nicotinamide metabolism",55,1753,0.031374786081004
+"Neisseria elongata","HC3","HC","Polysaccharides degradation",85,1753,0.0484883057615516
+"Neisseria elongata","HC3","HC","Signal transduction",94,1753,0.0536223616657159
+"Neisseria elongata","HC3","HC","Translation regulation",688,1753,0.392470051340559
+"Neisseria elongata","HC3","HC","Twitching motility",509,1753,0.290359383913292
+"Neisseria elongata","HC5","HC","Antioxidant defense",3,119,0.0252100840336134
+"Neisseria elongata","HC5","HC","Binding-effector",12,119,0.100840336134454
+"Neisseria elongata","HC5","HC","Cell adhesion",14,119,0.117647058823529
+"Neisseria elongata","HC5","HC","Nicotinamide metabolism",25,119,0.210084033613445
+"Neisseria elongata","HC5","HC","Polysaccharides degradation",2,119,0.0168067226890756
+"Neisseria elongata","HC5","HC","Signal transduction",5,119,0.0420168067226891
+"Neisseria elongata","HC5","HC","Translation regulation",38,119,0.319327731092437
+"Neisseria elongata","HC5","HC","Twitching motility",20,119,0.168067226890756
+"Neisseria elongata","HC6","HC","Antioxidant defense",17,512,0.033203125
+"Neisseria elongata","HC6","HC","Binding-effector",5,512,0.009765625
+"Neisseria elongata","HC6","HC","Cell adhesion",12,512,0.0234375
+"Neisseria elongata","HC6","HC","Nicotinamide metabolism",182,512,0.35546875
+"Neisseria elongata","HC6","HC","Polysaccharides degradation",7,512,0.013671875
+"Neisseria elongata","HC6","HC","Signal transduction",41,512,0.080078125
+"Neisseria elongata","HC6","HC","Translation regulation",35,512,0.068359375
+"Neisseria elongata","HC6","HC","Twitching motility",213,512,0.416015625
+"Neisseria elongata","HC7","HC","Antioxidant defense",26,1409,0.0184528034066714
+"Neisseria elongata","HC7","HC","Binding-effector",198,1409,0.140525195173882
+"Neisseria elongata","HC7","HC","Cell adhesion",18,1409,0.0127750177430802
+"Neisseria elongata","HC7","HC","Nicotinamide metabolism",120,1409,0.085166784953868
+"Neisseria elongata","HC7","HC","Polysaccharides degradation",83,1409,0.0589070262597587
+"Neisseria elongata","HC7","HC","Signal transduction",98,1409,0.0695528743789922
+"Neisseria elongata","HC7","HC","Translation regulation",626,1409,0.444286728176011
+"Neisseria elongata","HC7","HC","Twitching motility",240,1409,0.170333569907736
+"Neisseria elongata","HC8","HC","Antioxidant defense",3,169,0.0177514792899408
+"Neisseria elongata","HC8","HC","Binding-effector",5,169,0.029585798816568
+"Neisseria elongata","HC8","HC","Cell adhesion",12,169,0.0710059171597633
+"Neisseria elongata","HC8","HC","Nicotinamide metabolism",20,169,0.118343195266272
+"Neisseria elongata","HC8","HC","Polysaccharides degradation",8,169,0.0473372781065089
+"Neisseria elongata","HC8","HC","Signal transduction",3,169,0.0177514792899408
+"Neisseria elongata","HC8","HC","Translation regulation",22,169,0.130177514792899
+"Neisseria elongata","HC8","HC","Twitching motility",96,169,0.568047337278107
+"Neisseria elongata","Pd1","Pd","Antioxidant defense",20,433,0.046189376443418
+"Neisseria elongata","Pd1","Pd","Binding-effector",4,433,0.0092378752886836
+"Neisseria elongata","Pd1","Pd","Cell adhesion",14,433,0.0323325635103926
+"Neisseria elongata","Pd1","Pd","Nicotinamide metabolism",68,433,0.157043879907621
+"Neisseria elongata","Pd1","Pd","Polysaccharides degradation",9,433,0.0207852193995381
+"Neisseria elongata","Pd1","Pd","Signal transduction",19,433,0.0438799076212471
+"Neisseria elongata","Pd1","Pd","Translation regulation",42,433,0.0969976905311778
+"Neisseria elongata","Pd1","Pd","Twitching motility",257,433,0.593533487297921
+"Neisseria elongata","Pd2","Pd","Antioxidant defense",1,53,0.0188679245283019
+"Neisseria elongata","Pd2","Pd","Binding-effector",0,53,0
+"Neisseria elongata","Pd2","Pd","Cell adhesion",2,53,0.0377358490566038
+"Neisseria elongata","Pd2","Pd","Nicotinamide metabolism",9,53,0.169811320754717
+"Neisseria elongata","Pd2","Pd","Polysaccharides degradation",1,53,0.0188679245283019
+"Neisseria elongata","Pd2","Pd","Signal transduction",8,53,0.150943396226415
+"Neisseria elongata","Pd2","Pd","Translation regulation",5,53,0.0943396226415094
+"Neisseria elongata","Pd2","Pd","Twitching motility",27,53,0.509433962264151
+"Neisseria elongata","Pd3","Pd","Antioxidant defense",15,319,0.0470219435736677
+"Neisseria elongata","Pd3","Pd","Binding-effector",0,319,0
+"Neisseria elongata","Pd3","Pd","Cell adhesion",45,319,0.141065830721003
+"Neisseria elongata","Pd3","Pd","Nicotinamide metabolism",28,319,0.0877742946708464
+"Neisseria elongata","Pd3","Pd","Polysaccharides degradation",6,319,0.0188087774294671
+"Neisseria elongata","Pd3","Pd","Signal transduction",20,319,0.0626959247648903
+"Neisseria elongata","Pd3","Pd","Translation regulation",11,319,0.0344827586206897
+"Neisseria elongata","Pd3","Pd","Twitching motility",194,319,0.608150470219436
+"Neisseria elongata","Pd8","Pd","Antioxidant defense",0,65,0
+"Neisseria elongata","Pd8","Pd","Binding-effector",0,65,0
+"Neisseria elongata","Pd8","Pd","Cell adhesion",0,65,0
+"Neisseria elongata","Pd8","Pd","Nicotinamide metabolism",64,65,0.984615384615385
+"Neisseria elongata","Pd8","Pd","Polysaccharides degradation",0,65,0
+"Neisseria elongata","Pd8","Pd","Signal transduction",1,65,0.0153846153846154
+"Neisseria elongata","Pd8","Pd","Translation regulation",0,65,0
+"Neisseria elongata","Pd8","Pd","Twitching motility",0,65,0
+"Porphyromonas gingivalis","HC1","HC","Anaerobic metabolism",10,182,0.0549450549450549
+"Porphyromonas gingivalis","HC1","HC","General metabolic",19,182,0.104395604395604
+"Porphyromonas gingivalis","HC1","HC","Oxidative stress defense",126,182,0.692307692307692
+"Porphyromonas gingivalis","HC1","HC","Polysaccharide degradation",3,182,0.0164835164835165
+"Porphyromonas gingivalis","HC1","HC","Proteolysis",12,182,0.0659340659340659
+"Porphyromonas gingivalis","HC1","HC","Signal transduction",7,182,0.0384615384615385
+"Porphyromonas gingivalis","HC1","HC","Transcriptional regulation",5,182,0.0274725274725275
+"Porphyromonas gingivalis","Pd2","Pd","Anaerobic metabolism",17,152,0.111842105263158
+"Porphyromonas gingivalis","Pd2","Pd","General metabolic",48,152,0.315789473684211
+"Porphyromonas gingivalis","Pd2","Pd","Oxidative stress defense",32,152,0.210526315789474
+"Porphyromonas gingivalis","Pd2","Pd","Polysaccharide degradation",7,152,0.0460526315789474
+"Porphyromonas gingivalis","Pd2","Pd","Proteolysis",18,152,0.118421052631579
+"Porphyromonas gingivalis","Pd2","Pd","Signal transduction",23,152,0.151315789473684
+"Porphyromonas gingivalis","Pd2","Pd","Transcriptional regulation",7,152,0.0460526315789474
+"Porphyromonas gingivalis","Pd3","Pd","Anaerobic metabolism",23,144,0.159722222222222
+"Porphyromonas gingivalis","Pd3","Pd","General metabolic",53,144,0.368055555555556
+"Porphyromonas gingivalis","Pd3","Pd","Oxidative stress defense",5,144,0.0347222222222222
+"Porphyromonas gingivalis","Pd3","Pd","Polysaccharide degradation",15,144,0.104166666666667
+"Porphyromonas gingivalis","Pd3","Pd","Proteolysis",34,144,0.236111111111111
+"Porphyromonas gingivalis","Pd3","Pd","Signal transduction",9,144,0.0625
+"Porphyromonas gingivalis","Pd3","Pd","Transcriptional regulation",5,144,0.0347222222222222
+"Porphyromonas gingivalis","Pd4","Pd","Anaerobic metabolism",2,82,0.024390243902439
+"Porphyromonas gingivalis","Pd4","Pd","General metabolic",12,82,0.146341463414634
+"Porphyromonas gingivalis","Pd4","Pd","Oxidative stress defense",53,82,0.646341463414634
+"Porphyromonas gingivalis","Pd4","Pd","Polysaccharide degradation",1,82,0.0121951219512195
+"Porphyromonas gingivalis","Pd4","Pd","Proteolysis",8,82,0.0975609756097561
+"Porphyromonas gingivalis","Pd4","Pd","Signal transduction",6,82,0.0731707317073171
+"Porphyromonas gingivalis","Pd4","Pd","Transcriptional regulation",0,82,0
+"Porphyromonas gingivalis","Pd5","Pd","Anaerobic metabolism",285,2039,0.139774399215302
+"Porphyromonas gingivalis","Pd5","Pd","General metabolic",980,2039,0.480627758705248
+"Porphyromonas gingivalis","Pd5","Pd","Oxidative stress defense",113,2039,0.0554193231976459
+"Porphyromonas gingivalis","Pd5","Pd","Polysaccharide degradation",117,2039,0.0573810691515449
+"Porphyromonas gingivalis","Pd5","Pd","Proteolysis",354,2039,0.173614516920059
+"Porphyromonas gingivalis","Pd5","Pd","Signal transduction",131,2039,0.0642471799901913
+"Porphyromonas gingivalis","Pd5","Pd","Transcriptional regulation",59,2039,0.0289357528200098
+"Porphyromonas gingivalis","Pd6","Pd","Anaerobic metabolism",36,401,0.0897755610972569
+"Porphyromonas gingivalis","Pd6","Pd","General metabolic",128,401,0.319201995012469
+"Porphyromonas gingivalis","Pd6","Pd","Oxidative stress defense",71,401,0.177057356608479
+"Porphyromonas gingivalis","Pd6","Pd","Polysaccharide degradation",18,401,0.0448877805486284
+"Porphyromonas gingivalis","Pd6","Pd","Proteolysis",46,401,0.114713216957606
+"Porphyromonas gingivalis","Pd6","Pd","Signal transduction",76,401,0.189526184538653
+"Porphyromonas gingivalis","Pd6","Pd","Transcriptional regulation",26,401,0.0648379052369077
+"Porphyromonas gingivalis","Pd7","Pd","Anaerobic metabolism",83,749,0.110814419225634
+"Porphyromonas gingivalis","Pd7","Pd","General metabolic",295,749,0.393858477970628
+"Porphyromonas gingivalis","Pd7","Pd","Oxidative stress defense",103,749,0.137516688918558
+"Porphyromonas gingivalis","Pd7","Pd","Polysaccharide degradation",44,749,0.0587449933244326
+"Porphyromonas gingivalis","Pd7","Pd","Proteolysis",125,749,0.166889185580774
+"Porphyromonas gingivalis","Pd7","Pd","Signal transduction",68,749,0.0907877169559413
+"Porphyromonas gingivalis","Pd7","Pd","Transcriptional regulation",31,749,0.041388518024032
+"Porphyromonas gingivalis","Pd8","Pd","Anaerobic metabolism",9,275,0.0327272727272727
+"Porphyromonas gingivalis","Pd8","Pd","General metabolic",25,275,0.0909090909090909
+"Porphyromonas gingivalis","Pd8","Pd","Oxidative stress defense",4,275,0.0145454545454545
+"Porphyromonas gingivalis","Pd8","Pd","Polysaccharide degradation",1,275,0.00363636363636364
+"Porphyromonas gingivalis","Pd8","Pd","Proteolysis",2,275,0.00727272727272727
+"Porphyromonas gingivalis","Pd8","Pd","Signal transduction",231,275,0.84
+"Porphyromonas gingivalis","Pd8","Pd","Transcriptional regulation",3,275,0.0109090909090909
+"Prevotella intermedia","HC3","HC","Anaerobic metabolism",26,168,0.154761904761905
+"Prevotella intermedia","HC3","HC","Chitin hydrolysis",9,168,0.0535714285714286
+"Prevotella intermedia","HC3","HC","Fatty acid synthesis",0,168,0
+"Prevotella intermedia","HC3","HC","Formylglycine generation",3,168,0.0178571428571429
+"Prevotella intermedia","HC3","HC","General metabolic",78,168,0.464285714285714
+"Prevotella intermedia","HC3","HC","Glycosyl transfer",18,168,0.107142857142857
+"Prevotella intermedia","HC3","HC","Protein degradation",1,168,0.00595238095238095
+"Prevotella intermedia","HC3","HC","Signal transduction",17,168,0.101190476190476
+"Prevotella intermedia","HC3","HC","Sugar lactone hydrolysis",6,168,0.0357142857142857
+"Prevotella intermedia","HC3","HC","Transcriptional regulator",10,168,0.0595238095238095
+"Prevotella intermedia","HC4","HC","Anaerobic metabolism",9,116,0.0775862068965517
+"Prevotella intermedia","HC4","HC","Chitin hydrolysis",11,116,0.0948275862068965
+"Prevotella intermedia","HC4","HC","Fatty acid synthesis",2,116,0.0172413793103448
+"Prevotella intermedia","HC4","HC","Formylglycine generation",9,116,0.0775862068965517
+"Prevotella intermedia","HC4","HC","General metabolic",36,116,0.310344827586207
+"Prevotella intermedia","HC4","HC","Glycosyl transfer",6,116,0.0517241379310345
+"Prevotella intermedia","HC4","HC","Protein degradation",3,116,0.0258620689655172
+"Prevotella intermedia","HC4","HC","Signal transduction",10,116,0.0862068965517241
+"Prevotella intermedia","HC4","HC","Sugar lactone hydrolysis",14,116,0.120689655172414
+"Prevotella intermedia","HC4","HC","Transcriptional regulator",16,116,0.137931034482759
+"Prevotella intermedia","HC5","HC","Anaerobic metabolism",109,842,0.129453681710214
+"Prevotella intermedia","HC5","HC","Chitin hydrolysis",24,842,0.0285035629453682
+"Prevotella intermedia","HC5","HC","Fatty acid synthesis",25,842,0.0296912114014252
+"Prevotella intermedia","HC5","HC","Formylglycine generation",32,842,0.0380047505938242
+"Prevotella intermedia","HC5","HC","General metabolic",353,842,0.419239904988124
+"Prevotella intermedia","HC5","HC","Glycosyl transfer",43,842,0.0510688836104513
+"Prevotella intermedia","HC5","HC","Protein degradation",3,842,0.00356294536817102
+"Prevotella intermedia","HC5","HC","Signal transduction",121,842,0.143705463182898
+"Prevotella intermedia","HC5","HC","Sugar lactone hydrolysis",65,842,0.0771971496437055
+"Prevotella intermedia","HC5","HC","Transcriptional regulator",67,842,0.0795724465558195
+"Prevotella intermedia","HC6","HC","Anaerobic metabolism",111,1243,0.0893000804505229
+"Prevotella intermedia","HC6","HC","Chitin hydrolysis",2,1243,0.00160901045856798
+"Prevotella intermedia","HC6","HC","Fatty acid synthesis",40,1243,0.0321802091713596
+"Prevotella intermedia","HC6","HC","Formylglycine generation",54,1243,0.0434432823813355
+"Prevotella intermedia","HC6","HC","General metabolic",590,1243,0.474658085277554
+"Prevotella intermedia","HC6","HC","Glycosyl transfer",91,1243,0.0732099758648431
+"Prevotella intermedia","HC6","HC","Protein degradation",15,1243,0.0120675784392599
+"Prevotella intermedia","HC6","HC","Signal transduction",158,1243,0.12711182622687
+"Prevotella intermedia","HC6","HC","Sugar lactone hydrolysis",132,1243,0.106194690265487
+"Prevotella intermedia","HC6","HC","Transcriptional regulator",50,1243,0.0402252614641995
+"Prevotella intermedia","HC7","HC","Anaerobic metabolism",17,83,0.204819277108434
+"Prevotella intermedia","HC7","HC","Chitin hydrolysis",3,83,0.036144578313253
+"Prevotella intermedia","HC7","HC","Fatty acid synthesis",4,83,0.0481927710843374
+"Prevotella intermedia","HC7","HC","Formylglycine generation",0,83,0
+"Prevotella intermedia","HC7","HC","General metabolic",27,83,0.325301204819277
+"Prevotella intermedia","HC7","HC","Glycosyl transfer",10,83,0.120481927710843
+"Prevotella intermedia","HC7","HC","Protein degradation",0,83,0
+"Prevotella intermedia","HC7","HC","Signal transduction",12,83,0.144578313253012
+"Prevotella intermedia","HC7","HC","Sugar lactone hydrolysis",5,83,0.0602409638554217
+"Prevotella intermedia","HC7","HC","Transcriptional regulator",5,83,0.0602409638554217
+"Prevotella intermedia","HC8","HC","Anaerobic metabolism",37,503,0.073558648111332
+"Prevotella intermedia","HC8","HC","Chitin hydrolysis",22,503,0.0437375745526839
+"Prevotella intermedia","HC8","HC","Fatty acid synthesis",6,503,0.0119284294234592
+"Prevotella intermedia","HC8","HC","Formylglycine generation",14,503,0.0278330019880716
+"Prevotella intermedia","HC8","HC","General metabolic",139,503,0.276341948310139
+"Prevotella intermedia","HC8","HC","Glycosyl transfer",107,503,0.21272365805169
+"Prevotella intermedia","HC8","HC","Protein degradation",26,503,0.0516898608349901
+"Prevotella intermedia","HC8","HC","Signal transduction",69,503,0.137176938369781
+"Prevotella intermedia","HC8","HC","Sugar lactone hydrolysis",49,503,0.0974155069582505
+"Prevotella intermedia","HC8","HC","Transcriptional regulator",34,503,0.0675944333996024
+"Prevotella intermedia","Pd1","Pd","Anaerobic metabolism",30,251,0.119521912350598
+"Prevotella intermedia","Pd1","Pd","Chitin hydrolysis",14,251,0.0557768924302789
+"Prevotella intermedia","Pd1","Pd","Fatty acid synthesis",5,251,0.0199203187250996
+"Prevotella intermedia","Pd1","Pd","Formylglycine generation",3,251,0.0119521912350598
+"Prevotella intermedia","Pd1","Pd","General metabolic",118,251,0.470119521912351
+"Prevotella intermedia","Pd1","Pd","Glycosyl transfer",14,251,0.0557768924302789
+"Prevotella intermedia","Pd1","Pd","Protein degradation",7,251,0.0278884462151394
+"Prevotella intermedia","Pd1","Pd","Signal transduction",33,251,0.131474103585657
+"Prevotella intermedia","Pd1","Pd","Sugar lactone hydrolysis",14,251,0.0557768924302789
+"Prevotella intermedia","Pd1","Pd","Transcriptional regulator",13,251,0.051792828685259
+"Prevotella intermedia","Pd2","Pd","Anaerobic metabolism",92,982,0.0936863543788187
+"Prevotella intermedia","Pd2","Pd","Chitin hydrolysis",45,982,0.0458248472505092
+"Prevotella intermedia","Pd2","Pd","Fatty acid synthesis",30,982,0.0305498981670061
+"Prevotella intermedia","Pd2","Pd","Formylglycine generation",14,982,0.0142566191446029
+"Prevotella intermedia","Pd2","Pd","General metabolic",285,982,0.290224032586558
+"Prevotella intermedia","Pd2","Pd","Glycosyl transfer",66,982,0.0672097759674134
+"Prevotella intermedia","Pd2","Pd","Protein degradation",201,982,0.204684317718941
+"Prevotella intermedia","Pd2","Pd","Signal transduction",121,982,0.123217922606925
+"Prevotella intermedia","Pd2","Pd","Sugar lactone hydrolysis",80,982,0.0814663951120163
+"Prevotella intermedia","Pd2","Pd","Transcriptional regulator",48,982,0.0488798370672098
+"Prevotella intermedia","Pd3","Pd","Anaerobic metabolism",94,1145,0.0820960698689956
+"Prevotella intermedia","Pd3","Pd","Chitin hydrolysis",64,1145,0.0558951965065502
+"Prevotella intermedia","Pd3","Pd","Fatty acid synthesis",43,1145,0.0375545851528384
+"Prevotella intermedia","Pd3","Pd","Formylglycine generation",48,1145,0.0419213973799127
+"Prevotella intermedia","Pd3","Pd","General metabolic",352,1145,0.307423580786026
+"Prevotella intermedia","Pd3","Pd","Glycosyl transfer",66,1145,0.0576419213973799
+"Prevotella intermedia","Pd3","Pd","Protein degradation",241,1145,0.210480349344978
+"Prevotella intermedia","Pd3","Pd","Signal transduction",106,1145,0.0925764192139738
+"Prevotella intermedia","Pd3","Pd","Sugar lactone hydrolysis",76,1145,0.0663755458515284
+"Prevotella intermedia","Pd3","Pd","Transcriptional regulator",55,1145,0.0480349344978166
+"Prevotella intermedia","Pd4","Pd","Anaerobic metabolism",39,191,0.204188481675393
+"Prevotella intermedia","Pd4","Pd","Chitin hydrolysis",13,191,0.0680628272251309
+"Prevotella intermedia","Pd4","Pd","Fatty acid synthesis",2,191,0.0104712041884817
+"Prevotella intermedia","Pd4","Pd","Formylglycine generation",2,191,0.0104712041884817
+"Prevotella intermedia","Pd4","Pd","General metabolic",57,191,0.298429319371728
+"Prevotella intermedia","Pd4","Pd","Glycosyl transfer",14,191,0.0732984293193717
+"Prevotella intermedia","Pd4","Pd","Protein degradation",23,191,0.120418848167539
+"Prevotella intermedia","Pd4","Pd","Signal transduction",18,191,0.0942408376963351
+"Prevotella intermedia","Pd4","Pd","Sugar lactone hydrolysis",8,191,0.0418848167539267
+"Prevotella intermedia","Pd4","Pd","Transcriptional regulator",15,191,0.0785340314136126
+"Prevotella intermedia","Pd5","Pd","Anaerobic metabolism",38,270,0.140740740740741
+"Prevotella intermedia","Pd5","Pd","Chitin hydrolysis",2,270,0.00740740740740741
+"Prevotella intermedia","Pd5","Pd","Fatty acid synthesis",8,270,0.0296296296296296
+"Prevotella intermedia","Pd5","Pd","Formylglycine generation",12,270,0.0444444444444444
+"Prevotella intermedia","Pd5","Pd","General metabolic",116,270,0.42962962962963
+"Prevotella intermedia","Pd5","Pd","Glycosyl transfer",19,270,0.0703703703703704
+"Prevotella intermedia","Pd5","Pd","Protein degradation",7,270,0.0259259259259259
+"Prevotella intermedia","Pd5","Pd","Signal transduction",28,270,0.103703703703704
+"Prevotella intermedia","Pd5","Pd","Sugar lactone hydrolysis",25,270,0.0925925925925926
+"Prevotella intermedia","Pd5","Pd","Transcriptional regulator",15,270,0.0555555555555556
+"Prevotella intermedia","Pd6","Pd","Anaerobic metabolism",70,561,0.124777183600713
+"Prevotella intermedia","Pd6","Pd","Chitin hydrolysis",6,561,0.0106951871657754
+"Prevotella intermedia","Pd6","Pd","Fatty acid synthesis",23,561,0.0409982174688057
+"Prevotella intermedia","Pd6","Pd","Formylglycine generation",15,561,0.0267379679144385
+"Prevotella intermedia","Pd6","Pd","General metabolic",150,561,0.267379679144385
+"Prevotella intermedia","Pd6","Pd","Glycosyl transfer",56,561,0.0998217468805704
+"Prevotella intermedia","Pd6","Pd","Protein degradation",46,561,0.0819964349376114
+"Prevotella intermedia","Pd6","Pd","Signal transduction",133,561,0.237076648841355
+"Prevotella intermedia","Pd6","Pd","Sugar lactone hydrolysis",30,561,0.053475935828877
+"Prevotella intermedia","Pd6","Pd","Transcriptional regulator",32,561,0.0570409982174688
+"Prevotella intermedia","Pd7","Pd","Anaerobic metabolism",46,271,0.169741697416974
+"Prevotella intermedia","Pd7","Pd","Chitin hydrolysis",1,271,0.003690036900369
+"Prevotella intermedia","Pd7","Pd","Fatty acid synthesis",8,271,0.029520295202952
+"Prevotella intermedia","Pd7","Pd","Formylglycine generation",16,271,0.0590405904059041
+"Prevotella intermedia","Pd7","Pd","General metabolic",64,271,0.236162361623616
+"Prevotella intermedia","Pd7","Pd","Glycosyl transfer",37,271,0.136531365313653
+"Prevotella intermedia","Pd7","Pd","Protein degradation",32,271,0.118081180811808
+"Prevotella intermedia","Pd7","Pd","Signal transduction",33,271,0.121771217712177
+"Prevotella intermedia","Pd7","Pd","Sugar lactone hydrolysis",22,271,0.0811808118081181
+"Prevotella intermedia","Pd7","Pd","Transcriptional regulator",12,271,0.044280442804428
+"Prevotella intermedia","Pd8","Pd","Anaerobic metabolism",7,152,0.0460526315789474
+"Prevotella intermedia","Pd8","Pd","Chitin hydrolysis",4,152,0.0263157894736842
+"Prevotella intermedia","Pd8","Pd","Fatty acid synthesis",8,152,0.0526315789473684
+"Prevotella intermedia","Pd8","Pd","Formylglycine generation",0,152,0
+"Prevotella intermedia","Pd8","Pd","General metabolic",12,152,0.0789473684210526
+"Prevotella intermedia","Pd8","Pd","Glycosyl transfer",4,152,0.0263157894736842
+"Prevotella intermedia","Pd8","Pd","Protein degradation",3,152,0.0197368421052632
+"Prevotella intermedia","Pd8","Pd","Signal transduction",111,152,0.730263157894737
+"Prevotella intermedia","Pd8","Pd","Sugar lactone hydrolysis",2,152,0.0131578947368421
+"Prevotella intermedia","Pd8","Pd","Transcriptional regulator",1,152,0.00657894736842105
+"Treponema denticola","Pd2","Pd","Agmatine biosynthesis",49,129,0.37984496124031
+"Treponema denticola","Pd2","Pd","Fatty acid biosynthesis",6,129,0.0465116279069767
+"Treponema denticola","Pd2","Pd","Ferredoxin metabolism",43,129,0.333333333333333
+"Treponema denticola","Pd2","Pd","Glycine catabolism",6,129,0.0465116279069767
+"Treponema denticola","Pd2","Pd","Signal transduction",25,129,0.193798449612403
+"Treponema denticola","Pd4","Pd","Agmatine biosynthesis",53,144,0.368055555555556
+"Treponema denticola","Pd4","Pd","Fatty acid biosynthesis",11,144,0.0763888888888889
+"Treponema denticola","Pd4","Pd","Ferredoxin metabolism",22,144,0.152777777777778
+"Treponema denticola","Pd4","Pd","Glycine catabolism",35,144,0.243055555555556
+"Treponema denticola","Pd4","Pd","Signal transduction",23,144,0.159722222222222
+"Treponema denticola","Pd5","Pd","Agmatine biosynthesis",351,1029,0.341107871720117
+"Treponema denticola","Pd5","Pd","Fatty acid biosynthesis",45,1029,0.043731778425656
+"Treponema denticola","Pd5","Pd","Ferredoxin metabolism",124,1029,0.120505344995141
+"Treponema denticola","Pd5","Pd","Glycine catabolism",369,1029,0.358600583090379
+"Treponema denticola","Pd5","Pd","Signal transduction",140,1029,0.136054421768707
+"Treponema denticola","Pd6","Pd","Agmatine biosynthesis",21,115,0.182608695652174
+"Treponema denticola","Pd6","Pd","Fatty acid biosynthesis",3,115,0.0260869565217391
+"Treponema denticola","Pd6","Pd","Ferredoxin metabolism",72,115,0.626086956521739
+"Treponema denticola","Pd6","Pd","Glycine catabolism",6,115,0.0521739130434783
+"Treponema denticola","Pd6","Pd","Signal transduction",13,115,0.11304347826087
+"Treponema denticola","Pd7","Pd","Agmatine biosynthesis",28,118,0.23728813559322
+"Treponema denticola","Pd7","Pd","Fatty acid biosynthesis",4,118,0.0338983050847458
+"Treponema denticola","Pd7","Pd","Ferredoxin metabolism",59,118,0.5
+"Treponema denticola","Pd7","Pd","Glycine catabolism",19,118,0.161016949152542
+"Treponema denticola","Pd7","Pd","Signal transduction",8,118,0.0677966101694915
+"Treponema denticola","Pd8","Pd","Agmatine biosynthesis",78,145,0.537931034482759
+"Treponema denticola","Pd8","Pd","Fatty acid biosynthesis",11,145,0.0758620689655172
+"Treponema denticola","Pd8","Pd","Ferredoxin metabolism",46,145,0.317241379310345
+"Treponema denticola","Pd8","Pd","Glycine catabolism",0,145,0
+"Treponema denticola","Pd8","Pd","Signal transduction",10,145,0.0689655172413793

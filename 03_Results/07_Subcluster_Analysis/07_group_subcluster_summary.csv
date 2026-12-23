@@ -1,0 +1,66 @@
+"species_info","group","celltype_sub","mean","sd","n"
+"Treponema denticola","Pd","Agmatine biosynthesis",0.341139375707356,0.123989207302206,6
+"Porphyromonas gingivalis","HC","Anaerobic metabolism",0.0549450549450549,NA,1
+"Prevotella intermedia","HC","Anaerobic metabolism",0.121579966506493,0.0517209980487515,6
+"Porphyromonas gingivalis","Pd","Anaerobic metabolism",0.0955780319504692,0.0510164211685022,7
+"Prevotella intermedia","Pd","Anaerobic metabolism",0.122600633951397,0.0500833420727299,8
+"Lautropia mirabilis","HC","Antioxidant defense",0.0350986845690968,0.0221033286688016,8
+"Neisseria elongata","HC","Antioxidant defense",0.0258645134522478,0.00806185140877643,7
+"Lautropia mirabilis","Pd","Antioxidant defense",0.0339602571403867,0.0207633425530767,5
+"Neisseria elongata","Pd","Antioxidant defense",0.0280198111363469,0.0228041004004139,4
+"Neisseria elongata","HC","Binding-effector",0.047794938650481,0.0530468912000042,7
+"Neisseria elongata","Pd","Binding-effector",0.0023094688221709,0.0046189376443418,4
+"Neisseria elongata","HC","Cell adhesion",0.0642354754976458,0.0572748543012442,7
+"Neisseria elongata","Pd","Cell adhesion",0.0527835608219999,0.0611679120454072,4
+"Lautropia mirabilis","HC","Chitin glycan catabolism",0.0521690647179078,0.018683198639794,8
+"Lautropia mirabilis","Pd","Chitin glycan catabolism",0.0581681992471284,0.0304422895111901,5
+"Prevotella intermedia","HC","Chitin hydrolysis",0.043065623508033,0.0308827766906637,6
+"Prevotella intermedia","Pd","Chitin hydrolysis",0.0342085230449631,0.0253021999797666,8
+"Lautropia mirabilis","HC","Energy metabolism",0.535754474151635,0.174084852523017,8
+"Lautropia mirabilis","Pd","Energy metabolism",0.592062844871944,0.0841357973661735,5
+"Treponema denticola","Pd","Fatty acid biosynthesis",0.0504132709655873,0.02119789083717,6
+"Prevotella intermedia","HC","Fatty acid synthesis",0.023205666731821,0.0170188828059158,6
+"Prevotella intermedia","Pd","Fatty acid synthesis",0.0314094659352727,0.0128617465795793,8
+"Treponema denticola","Pd","Ferredoxin metabolism",0.341657465323056,0.195561615289789,6
+"Prevotella intermedia","HC","Formylglycine generation",0.0341207307861543,0.0263040197945442,6
+"Prevotella intermedia","Pd","Formylglycine generation",0.0261030518391055,0.020487697016647,8
+"Porphyromonas gingivalis","HC","General metabolic",0.104395604395604,NA,1
+"Prevotella intermedia","HC","General metabolic",0.378361947544503,0.0850608000289402,6
+"Porphyromonas gingivalis","Pd","General metabolic",0.302111973607405,0.137830883656925,7
+"Prevotella intermedia","Pd","General metabolic",0.297289436684418,0.119428673781267,8
+"Treponema denticola","Pd","Glycine catabolism",0.143559771458155,0.137714080645147,6
+"Prevotella intermedia","HC","Glycosyl transfer",0.102725240051953,0.0609509797430965,6
+"Prevotella intermedia","Pd","Glycosyl transfer",0.0733707863940903,0.0327479396418962,8
+"Lautropia mirabilis","HC","Hemicellulose pectin catabolism",0.333367793603375,0.164248015298644,8
+"Lautropia mirabilis","Pd","Hemicellulose pectin catabolism",0.267244047263929,0.0550668158887903,5
+"Lautropia mirabilis","HC","Motility regulation",0.0436099829579854,0.0206021647167229,8
+"Lautropia mirabilis","Pd","Motility regulation",0.0485646514766122,0.037161336720274,5
+"Neisseria elongata","HC","Nicotinamide metabolism",0.128571505257742,0.116900541869958,7
+"Neisseria elongata","Pd","Nicotinamide metabolism",0.349811219987142,0.424734775588875,4
+"Porphyromonas gingivalis","HC","Oxidative stress defense",0.692307692307692,NA,1
+"Porphyromonas gingivalis","Pd","Oxidative stress defense",0.182304117813781,0.217632614350349,7
+"Porphyromonas gingivalis","HC","Polysaccharide degradation",0.0164835164835165,NA,1
+"Porphyromonas gingivalis","Pd","Polysaccharide degradation",0.0467235181225433,0.0331922370936893,7
+"Neisseria elongata","HC","Polysaccharides degradation",0.0446775762530962,0.024244946333633,7
+"Neisseria elongata","Pd","Polysaccharides degradation",0.0146154803393268,0.00978681030242357,4
+"Prevotella intermedia","HC","Protein degradation",0.0165224724267199,0.0194755622350372,6
+"Prevotella intermedia","Pd","Protein degradation",0.101151543153401,0.0768591583203823,8
+"Porphyromonas gingivalis","HC","Proteolysis",0.0659340659340659,NA,1
+"Porphyromonas gingivalis","Pd","Proteolysis",0.13065468372623,0.0718814269673315,7
+"Neisseria elongata","HC","Signal transduction",0.0588443019587625,0.025412915859539,7
+"Porphyromonas gingivalis","HC","Signal transduction",0.0384615384615385,NA,1
+"Prevotella intermedia","HC","Signal transduction",0.12332831896246,0.0242527257644623,6
+"Neisseria elongata","Pd","Signal transduction",0.068225960999292,0.0584741923494557,4
+"Porphyromonas gingivalis","Pd","Signal transduction",0.210221086095112,0.281867765439195,7
+"Prevotella intermedia","Pd","Signal transduction",0.204290501406858,0.217490642937673,8
+"Treponema denticola","Pd","Signal transduction",0.123230116545846,0.0501942510240726,6
+"Prevotella intermedia","HC","Sugar lactone hydrolysis",0.082908708601594,0.0314764870138716,6
+"Prevotella intermedia","Pd","Sugar lactone hydrolysis",0.0607388606392725,0.0256089577095638,8
+"Porphyromonas gingivalis","HC","Transcriptional regulation",0.0274725274725275,NA,1
+"Porphyromonas gingivalis","Pd","Transcriptional regulation",0.0324065886844586,0.0217884453159209,7
+"Prevotella intermedia","HC","Transcriptional regulator",0.0741813248802685,0.0337599391923163,6
+"Prevotella intermedia","Pd","Transcriptional regulator",0.0488371969512214,0.0200365578130385,8
+"Neisseria elongata","HC","Translation regulation",0.287488733484847,0.160592487113209,7
+"Neisseria elongata","Pd","Translation regulation",0.0564550179483442,0.047430302565715,4
+"Neisseria elongata","HC","Twitching motility",0.342522955445178,0.181703327979421,7
+"Neisseria elongata","Pd","Twitching motility",0.427779479945377,0.288485021581685,4

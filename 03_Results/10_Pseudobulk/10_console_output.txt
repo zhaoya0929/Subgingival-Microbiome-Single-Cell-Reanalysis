@@ -1,0 +1,62 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+          used (Mb) gc trigger  (Mb) max used (Mb)
+Ncells 1372328 73.3    2794451 149.3  1590260 85.0
+Vcells 2364489 18.1    8388608  64.0  4338595 33.2
+
+================================
+Processing sample: HC1 
+Barcode: 277 | COG: 10652 | subclusters: 8 
+
+================================
+Processing sample: HC2 
+Barcode: 95 | COG: 9234 | subclusters: 8 
+
+================================
+Processing sample: HC3 
+Barcode: 1753 | COG: 11094 | subclusters: 7 
+
+================================
+Processing sample: HC5 
+Barcode: 119 | COG: 12640 | subclusters: 8 
+
+================================
+Processing sample: HC6 
+Barcode: 512 | COG: 11258 | subclusters: 8 
+
+================================
+Processing sample: HC7 
+Barcode: 1409 | COG: 11157 | subclusters: 8 
+
+================================
+Processing sample: HC8 
+Barcode: 169 | COG: 14858 | subclusters: 8 
+
+================================
+Processing sample: Pd1 
+Barcode: 433 | COG: 10459 | subclusters: 8 
+
+================================
+Processing sample: Pd2 
+Barcode: 53 | COG: 12108 | subclusters: 7 
+
+================================
+Processing sample: Pd3 
+Barcode: 319 | COG: 14921 | subclusters: 7 
+
+================================
+Processing sample: Pd8 
+Barcode: 65 | COG: 10878 | subclusters: 2 
+
+total unified COGs: 42371 
+NULL
+
+================================
+Pseudobulk aggregation complete!
+COGs: 42371 
+sample-subcluster combinations: 79 
+total cells: 5204 
+output directory: <RESULT_DIR>/10_Nelongata_COG_Pseudobulk 

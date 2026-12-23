@@ -1,0 +1,166 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Loading required package: SeuratObject
+Loading required package: sp
+
+Attaching package: 'SeuratObject'
+
+The following objects are masked from 'package:base':
+
+    intersect, t
+
+v6.0 adds significant improvements in speed and efficiency, particularly for large datasets.
+For more information, see https://satijalab.org/seurat/articles/announcements.
+
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+                          orig.ident group
+HC1_AACCGCGACCCAATCGGCAG         HC1    HC
+HC2_AACCGCAGTTGGTAAGTAAT         HC2    HC
+HC3_AACCGACTCGATTGGGATAT         HC3    HC
+HC5_AACCGACTAACTTAAGGCGT         HC5    HC
+HC6_AACCGACTTCCGTCGGCCTT         HC6    HC
+HC7_AACCGACTTCGGTCCGTAAT         HC7    HC
+HC8_AACGAAGCGGCTAGTGCCTTC        HC8    HC
+Pd1_AACCGATTGGGAGCTGGCAGA        Pd1    Pd
+Pd2_AACTCCAACTCGGATGCGAAC        Pd2    Pd
+Pd3_AACCGCTAACGATGAGCTTG         Pd3    Pd
+Pd8_ATGCGCGACCGATGATAAGGA        Pd8    Pd
+   orig.ident group n_cells
+1         HC1    HC     277
+2         HC2    HC      95
+3         HC3    HC    1753
+4         HC5    HC     119
+5         HC6    HC     512
+6         HC7    HC    1409
+7         HC8    HC     169
+8         Pd1    Pd     433
+9         Pd2    Pd      53
+10        Pd3    Pd     319
+11        Pd8    Pd      65
+   orig.ident group                celltype_sub n_cells
+1         HC1    HC          Twitching motility     162
+2         HC1    HC      Translation regulation      51
+3         HC1    HC     Nicotinamide metabolism      13
+4         HC1    HC               Cell adhesion       1
+5         HC1    HC         Signal transduction      15
+6         HC1    HC            Binding-effector      12
+7         HC1    HC Polysaccharides degradation      12
+8         HC1    HC         Antioxidant defense      11
+9         HC2    HC          Twitching motility      19
+10        HC2    HC      Translation regulation      45
+11        HC2    HC     Nicotinamide metabolism       5
+12        HC2    HC               Cell adhesion       6
+13        HC2    HC         Signal transduction       9
+14        HC2    HC            Binding-effector       1
+15        HC2    HC Polysaccharides degradation       8
+16        HC2    HC         Antioxidant defense       2
+17        HC3    HC          Twitching motility     509
+18        HC3    HC      Translation regulation     688
+19        HC3    HC     Nicotinamide metabolism      55
+20        HC3    HC               Cell adhesion     277
+21        HC3    HC         Signal transduction      94
+22        HC3    HC Polysaccharides degradation      85
+23        HC3    HC         Antioxidant defense      45
+24        HC5    HC          Twitching motility      20
+25        HC5    HC      Translation regulation      38
+26        HC5    HC     Nicotinamide metabolism      25
+27        HC5    HC               Cell adhesion      14
+28        HC5    HC         Signal transduction       5
+29        HC5    HC            Binding-effector      12
+30        HC5    HC Polysaccharides degradation       2
+31        HC5    HC         Antioxidant defense       3
+32        HC6    HC          Twitching motility     213
+33        HC6    HC      Translation regulation      35
+34        HC6    HC     Nicotinamide metabolism     182
+35        HC6    HC               Cell adhesion      12
+36        HC6    HC         Signal transduction      41
+37        HC6    HC            Binding-effector       5
+38        HC6    HC Polysaccharides degradation       7
+39        HC6    HC         Antioxidant defense      17
+40        HC7    HC          Twitching motility     240
+41        HC7    HC      Translation regulation     626
+42        HC7    HC     Nicotinamide metabolism     120
+43        HC7    HC               Cell adhesion      18
+44        HC7    HC         Signal transduction      98
+45        HC7    HC            Binding-effector     198
+46        HC7    HC Polysaccharides degradation      83
+47        HC7    HC         Antioxidant defense      26
+48        HC8    HC          Twitching motility      96
+49        HC8    HC      Translation regulation      22
+50        HC8    HC     Nicotinamide metabolism      20
+51        HC8    HC               Cell adhesion      12
+52        HC8    HC         Signal transduction       3
+53        HC8    HC            Binding-effector       5
+54        HC8    HC Polysaccharides degradation       8
+55        HC8    HC         Antioxidant defense       3
+56        Pd1    Pd          Twitching motility     257
+57        Pd1    Pd      Translation regulation      42
+58        Pd1    Pd     Nicotinamide metabolism      68
+59        Pd1    Pd               Cell adhesion      14
+60        Pd1    Pd         Signal transduction      19
+61        Pd1    Pd            Binding-effector       4
+62        Pd1    Pd Polysaccharides degradation       9
+63        Pd1    Pd         Antioxidant defense      20
+64        Pd2    Pd          Twitching motility      27
+65        Pd2    Pd      Translation regulation       5
+66        Pd2    Pd     Nicotinamide metabolism       9
+67        Pd2    Pd               Cell adhesion       2
+68        Pd2    Pd         Signal transduction       8
+69        Pd2    Pd Polysaccharides degradation       1
+70        Pd2    Pd         Antioxidant defense       1
+71        Pd3    Pd          Twitching motility     194
+72        Pd3    Pd      Translation regulation      11
+73        Pd3    Pd     Nicotinamide metabolism      28
+74        Pd3    Pd               Cell adhesion      45
+75        Pd3    Pd         Signal transduction      20
+76        Pd3    Pd Polysaccharides degradation       6
+77        Pd3    Pd         Antioxidant defense      15
+78        Pd8    Pd     Nicotinamide metabolism      64
+79        Pd8    Pd         Signal transduction       1
+# A tibble: 79 x 6
+   orig.ident group celltype_sub                n_cells total_cells proportion
+   <fct>      <chr> <fct>                         <int>       <int>      <dbl>
+ 1 HC1        HC    Twitching motility              162         277    0.585  
+ 2 HC1        HC    Translation regulation           51         277    0.184  
+ 3 HC1        HC    Nicotinamide metabolism          13         277    0.0469 
+ 4 HC1        HC    Cell adhesion                     1         277    0.00361
+ 5 HC1        HC    Signal transduction              15         277    0.0542 
+ 6 HC1        HC    Binding-effector                 12         277    0.0433 
+ 7 HC1        HC    Polysaccharides degradation      12         277    0.0433 
+ 8 HC1        HC    Antioxidant defense              11         277    0.0397 
+ 9 HC2        HC    Twitching motility               19          95    0.2    
+10 HC2        HC    Translation regulation           45          95    0.474  
+# i 69 more rows
+# A tibble: 16 x 5
+   group celltype_sub                n_cells total_cells proportion
+   <chr> <fct>                         <int>       <int>      <dbl>
+ 1 HC    Twitching motility             1259        4334    0.290  
+ 2 HC    Translation regulation         1505        4334    0.347  
+ 3 HC    Nicotinamide metabolism         420        4334    0.0969 
+ 4 HC    Cell adhesion                   340        4334    0.0784 
+ 5 HC    Signal transduction             265        4334    0.0611 
+ 6 HC    Binding-effector                233        4334    0.0538 
+ 7 HC    Polysaccharides degradation     205        4334    0.0473 
+ 8 HC    Antioxidant defense             107        4334    0.0247 
+ 9 Pd    Twitching motility              478         870    0.549  
+10 Pd    Translation regulation           58         870    0.0667 
+11 Pd    Nicotinamide metabolism         169         870    0.194  
+12 Pd    Cell adhesion                    61         870    0.0701 
+13 Pd    Signal transduction              48         870    0.0552 
+14 Pd    Binding-effector                  4         870    0.00460
+15 Pd    Polysaccharides degradation      16         870    0.0184 
+16 Pd    Antioxidant defense              36         870    0.0414 
+Stage 2 sample-structure check complete!

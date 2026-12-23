@@ -1,0 +1,37 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300924 16.1     703348 37.6   506991 27.1
+Vcells 512523  4.0    8388608 64.0  1932716 14.8
+Loading required package: limma
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC1 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC2 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC3 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC5 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC6 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC7 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: HC8 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: Pd1 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: Pd2 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: Pd3 
+calcNormFactors has been renamed to normLibSizes
+Removing sample: Pd8 
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+calcNormFactors has been renamed to normLibSizes
+
+Sensitivity analysis completed.
+Results: <RESULT_DIR>/10_Nelongata_COG_Pseudobulk/14_Sensitivity 

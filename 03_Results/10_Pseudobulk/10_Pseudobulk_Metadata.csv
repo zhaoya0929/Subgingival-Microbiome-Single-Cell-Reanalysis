@@ -1,0 +1,80 @@
+"sample","group","subcluster","cell_number"
+"HC1","HC","Nicotinamide metabolism",13
+"HC1","HC","Translation regulation",51
+"HC1","HC","Signal transduction",15
+"HC1","HC","Twitching motility",162
+"HC1","HC","Polysaccharides degradation",12
+"HC1","HC","Antioxidant defense",11
+"HC1","HC","Binding-effector",12
+"HC1","HC","Cell adhesion",1
+"HC2","HC","Translation regulation",45
+"HC2","HC","Twitching motility",19
+"HC2","HC","Polysaccharides degradation",8
+"HC2","HC","Antioxidant defense",2
+"HC2","HC","Cell adhesion",6
+"HC2","HC","Nicotinamide metabolism",5
+"HC2","HC","Signal transduction",9
+"HC2","HC","Binding-effector",1
+"HC3","HC","Signal transduction",94
+"HC3","HC","Cell adhesion",277
+"HC3","HC","Polysaccharides degradation",85
+"HC3","HC","Twitching motility",509
+"HC3","HC","Translation regulation",688
+"HC3","HC","Antioxidant defense",45
+"HC3","HC","Nicotinamide metabolism",55
+"HC5","HC","Translation regulation",38
+"HC5","HC","Nicotinamide metabolism",25
+"HC5","HC","Binding-effector",12
+"HC5","HC","Twitching motility",20
+"HC5","HC","Cell adhesion",14
+"HC5","HC","Polysaccharides degradation",2
+"HC5","HC","Signal transduction",5
+"HC5","HC","Antioxidant defense",3
+"HC6","HC","Nicotinamide metabolism",182
+"HC6","HC","Antioxidant defense",17
+"HC6","HC","Twitching motility",213
+"HC6","HC","Signal transduction",41
+"HC6","HC","Cell adhesion",12
+"HC6","HC","Translation regulation",35
+"HC6","HC","Polysaccharides degradation",7
+"HC6","HC","Binding-effector",5
+"HC7","HC","Twitching motility",240
+"HC7","HC","Translation regulation",626
+"HC7","HC","Signal transduction",98
+"HC7","HC","Polysaccharides degradation",83
+"HC7","HC","Nicotinamide metabolism",120
+"HC7","HC","Binding-effector",198
+"HC7","HC","Cell adhesion",18
+"HC7","HC","Antioxidant defense",26
+"HC8","HC","Nicotinamide metabolism",20
+"HC8","HC","Signal transduction",3
+"HC8","HC","Translation regulation",22
+"HC8","HC","Twitching motility",96
+"HC8","HC","Antioxidant defense",3
+"HC8","HC","Binding-effector",5
+"HC8","HC","Cell adhesion",12
+"HC8","HC","Polysaccharides degradation",8
+"Pd1","Pd","Antioxidant defense",20
+"Pd1","Pd","Nicotinamide metabolism",68
+"Pd1","Pd","Twitching motility",257
+"Pd1","Pd","Polysaccharides degradation",9
+"Pd1","Pd","Translation regulation",42
+"Pd1","Pd","Cell adhesion",14
+"Pd1","Pd","Signal transduction",19
+"Pd1","Pd","Binding-effector",4
+"Pd2","Pd","Twitching motility",27
+"Pd2","Pd","Signal transduction",8
+"Pd2","Pd","Nicotinamide metabolism",9
+"Pd2","Pd","Translation regulation",5
+"Pd2","Pd","Cell adhesion",2
+"Pd2","Pd","Antioxidant defense",1
+"Pd2","Pd","Polysaccharides degradation",1
+"Pd3","Pd","Nicotinamide metabolism",28
+"Pd3","Pd","Translation regulation",11
+"Pd3","Pd","Signal transduction",20
+"Pd3","Pd","Antioxidant defense",15
+"Pd3","Pd","Polysaccharides degradation",6
+"Pd3","Pd","Twitching motility",194
+"Pd3","Pd","Cell adhesion",45
+"Pd8","Pd","Nicotinamide metabolism",64
+"Pd8","Pd","Signal transduction",1

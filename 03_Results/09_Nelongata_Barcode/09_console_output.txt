@@ -1,0 +1,79 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Loading required package: SeuratObject
+Loading required package: sp
+
+Attaching package: 'SeuratObject'
+
+The following objects are masked from 'package:base':
+
+    intersect, t
+
+v6.0 adds significant improvements in speed and efficiency, particularly for large datasets.
+For more information, see https://satijalab.org/seurat/articles/announcements.
+
+stripped barcodes shared across samples: 4 (same sequence shared by different samples; does not affect per-sample matching)
+
+Checking sample: HC1 
+matrix barcodes: 9151 | RDS cells: 277 | matched: 277 
+
+Checking sample: HC2 
+matrix barcodes: 5116 | RDS cells: 95 | matched: 95 
+
+Checking sample: HC3 
+matrix barcodes: 11893 | RDS cells: 1753 | matched: 1753 
+
+Checking sample: HC5 
+matrix barcodes: 10777 | RDS cells: 119 | matched: 119 
+
+Checking sample: HC6 
+matrix barcodes: 9899 | RDS cells: 512 | matched: 512 
+
+Checking sample: HC7 
+matrix barcodes: 7225 | RDS cells: 1409 | matched: 1409 
+
+Checking sample: HC8 
+matrix barcodes: 9744 | RDS cells: 169 | matched: 169 
+
+Checking sample: Pd1 
+matrix barcodes: 8698 | RDS cells: 433 | matched: 433 
+
+Checking sample: Pd2 
+matrix barcodes: 5778 | RDS cells: 53 | matched: 53 
+
+Checking sample: Pd3 
+matrix barcodes: 8815 | RDS cells: 319 | matched: 319 
+
+Checking sample: Pd8 
+matrix barcodes: 7000 | RDS cells: 65 | matched: 65 
+    sample matrix_barcode_n rds_cell_n matched_n rds_match_rate
+HC1    HC1             9151        277       277              1
+HC2    HC2             5116         95        95              1
+HC3    HC3            11893       1753      1753              1
+HC5    HC5            10777        119       119              1
+HC6    HC6             9899        512       512              1
+HC7    HC7             7225       1409      1409              1
+HC8    HC8             9744        169       169              1
+Pd1    Pd1             8698        433       433              1
+Pd2    Pd2             5778         53        53              1
+Pd3    Pd3             8815        319       319              1
+Pd8    Pd8             7000         65        65              1
+    matrix_match_rate
+HC1       0.030269916
+HC2       0.018569195
+HC3       0.147397629
+HC5       0.011042034
+HC6       0.051722396
+HC7       0.195017301
+HC8       0.017344007
+Pd1       0.049781559
+Pd2       0.009172724
+Pd3       0.036188315
+Pd8       0.009285714
+
+total matched cells: 5204 
+
+Check complete; original files were not modified.

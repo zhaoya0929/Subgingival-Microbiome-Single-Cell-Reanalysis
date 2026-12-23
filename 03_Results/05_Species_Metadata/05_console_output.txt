@@ -1,0 +1,52 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Loading required package: SeuratObject
+Loading required package: sp
+
+Attaching package: 'SeuratObject'
+
+The following objects are masked from 'package:base':
+
+    intersect, t
+
+v6.0 adds significant improvements in speed and efficiency, particularly for large datasets.
+For more information, see https://satijalab.org/seurat/articles/announcements.
+
+
+================================
+Processing: L.mirabilis 
+total cells:  12919 
+metadata fields:  orig.ident, nCount_RNA, nFeature_RNA, species_info, group, nCount_SCT, nFeature_SCT, SCT_snn_res.0.4, seurat_clusters, BC, celltype, sample, SCT_snn_res.0.1, celltype_sub, DegradationGenesRatio 
+number of samples:  13 
+
+================================
+Processing: N.elongata 
+total cells:  5204 
+metadata fields:  orig.ident, nCount_RNA, nFeature_RNA, species_info, group, nCount_SCT, nFeature_SCT, SCT_snn_res.0.4, seurat_clusters, BC, celltype, SCT_snn_res.0.35, celltype_sub 
+number of samples:  11 
+
+================================
+Processing: P.gingivalis 
+total cells:  4024 
+metadata fields:  orig.ident, nCount_RNA, nFeature_RNA, species_info, group, nCount_SCT, nFeature_SCT, SCT_snn_res.0.4, seurat_clusters, BC, celltype, SCT_snn_res.0.2, celltype_sub 
+number of samples:  8 
+
+================================
+Processing: P.intermedia 
+total cells:  6778 
+metadata fields:  orig.ident, nCount_RNA, nFeature_RNA, species_info, group, nCount_SCT, nFeature_SCT, SCT_snn_res.0.4, seurat_clusters, BC, celltype, SCT_snn_res.0.2, celltype_sub 
+number of samples:  14 
+
+================================
+Processing: T.denticola 
+total cells:  1680 
+metadata fields:  orig.ident, nCount_RNA, nFeature_RNA, species_info, group, nCount_SCT, nFeature_SCT, SCT_snn_res.0.4, seurat_clusters, BC, celltype, SCT_snn_res.0.2, celltype_sub 
+number of samples:  6 
+
+================================
+All done!
+results saved to:  <RESULT_DIR> 
+================================

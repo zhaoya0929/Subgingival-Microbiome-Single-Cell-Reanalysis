@@ -1,0 +1,21 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+total COG rows:  42371 
+unique COG IDs:  42371 
+gene-name conflicts:  0 
+# A tibble: 0 x 3
+# i 3 variables: COG_ID <chr>, gene_number <int>, genes <chr>

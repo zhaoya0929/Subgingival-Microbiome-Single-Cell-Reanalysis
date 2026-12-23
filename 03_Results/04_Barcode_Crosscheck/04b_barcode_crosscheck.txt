@@ -1,0 +1,44 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Loading required package: SeuratObject
+Loading required package: sp
+
+Attaching package: 'SeuratObject'
+
+The following objects are masked from 'package:base':
+
+    intersect, t
+
+v6.0 adds significant improvements in speed and efficiency, particularly for large datasets.
+For more information, see https://satijalab.org/seurat/articles/announcements.
+
+          used  (Mb) gc trigger  (Mb) max used  (Mb)
+Ncells 3181849 170.0    5971317 319.0  5927156 316.6
+Vcells 5465204  41.7   51321412 391.6 53633603 409.2
+=== N.elongata.rds barcode example ===
+[1] "HC1_AACCGCGACCCAATCGGCAG" "HC1_AACCGGATGAGGCAGGATAT"
+[3] "HC1_AACGAACCTAGTATCGCAGG"
+total cells: 5204 
+
+========== HC1 ==========
+matrix barcode count: 9151 
+RDS cell count for this sample: 277 
+barcodes matched after prefix removal: 277 
+fraction of RDS cells matched for this sample: 100 %
+
+========== HC4 ==========
+matrix barcode count: 6715 
+RDS cell count for this sample: 0 
+barcodes matched after prefix removal: 0 
+fraction of RDS cells matched for this sample: 0 %
+
+========== Pd4 ==========
+matrix barcode count: 8912 
+RDS cell count for this sample: 0 
+barcodes matched after prefix removal: 0 
+fraction of RDS cells matched for this sample: 0 %
+
+Cross-check complete (expression matrices were not extracted).

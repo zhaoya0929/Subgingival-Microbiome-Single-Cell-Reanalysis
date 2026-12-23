@@ -1,0 +1,21 @@
+Subgingival-Microbiome-Single-Cell-Reanalysis - Reference Environment Record
+Record date: 2026-12-23
+
+R version: 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Operating system: Windows 11 x64 (build 26300)
+Locale: C
+System code page: 65001
+Time zone: Asia/Shanghai
+Bioconductor: 3.24
+
+Important scope note:
+This file records the reference R installation/platform information. It is not
+a full capture of all namespaces attached during every analysis script.
+The package inventory is recorded separately in 01_Data/package_versions.csv,
+and the package dependency snapshot is recorded in renv.lock.
+The edgeR analysis-specific session record is archived at:
+03_Results/10_Pseudobulk/13_edgeR/13_sessionInfo.txt
+
+For exact reproduction, restore the package versions from renv.lock and run
+the scripts using the documented inputs and run order.

@@ -1,0 +1,55 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300924 16.1     703348 37.6   506991 27.1
+Vcells 512523  4.0    8388608 64.0  1932716 14.8
+Loading required package: limma
+Reading data...
+
+====================================
+Analyzing: Nicotinamide metabolism 
+Analysis type: Primary 
+====================================
+Sample numbers:
+
+HC Pd 
+ 6  3 
+COGs before filtering: 4103 
+COGs after filtering: 241 
+calcNormFactors has been renamed to normLibSizes
+FDR < 0.05: 0 
+
+====================================
+Analyzing: Twitching motility 
+Analysis type: Primary 
+====================================
+Sample numbers:
+
+HC Pd 
+ 7  3 
+COGs before filtering: 4783 
+COGs after filtering: 759 
+calcNormFactors has been renamed to normLibSizes
+FDR < 0.05: 0 
+
+====================================
+Analyzing: Translation regulation 
+Analysis type: Exploratory 
+====================================
+Sample numbers:
+
+HC Pd 
+ 7  3 
+COGs before filtering: 4831 
+COGs after filtering: 203 
+calcNormFactors has been renamed to normLibSizes
+FDR < 0.05: 0 
+
+====================================
+All analyses completed.
+Results directory:
+<RESULT_DIR>/10_Nelongata_COG_Pseudobulk/13_edgeR_results 
+====================================

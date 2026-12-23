@@ -1,0 +1,83 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300924 16.1     703348 37.6   506991 27.1
+Vcells 512523  4.0    8388608 64.0  1932716 14.8
+Statistical tests complete!
+subclusters tested:  23 
+number with FDR < 0.05:  0 
+                 species                      subcluster n_HC n_Pd    mean_HC
+1    Lautropia mirabilis             Antioxidant defense    8    5 0.03509868
+2    Lautropia mirabilis        Chitin glycan catabolism    8    5 0.05216906
+3    Lautropia mirabilis               Energy metabolism    8    5 0.53575447
+4    Lautropia mirabilis Hemicellulose pectin catabolism    8    5 0.33336779
+5    Lautropia mirabilis             Motility regulation    8    5 0.04360998
+17    Neisseria elongata                Binding-effector    7    4 0.04779494
+22    Neisseria elongata          Translation regulation    7    4 0.28748873
+20    Neisseria elongata     Polysaccharides degradation    7    4 0.04467758
+19    Neisseria elongata         Nicotinamide metabolism    7    4 0.12857151
+23    Neisseria elongata              Twitching motility    7    4 0.34252296
+16    Neisseria elongata             Antioxidant defense    7    4 0.02586451
+18    Neisseria elongata                   Cell adhesion    7    4 0.06423548
+21    Neisseria elongata             Signal transduction    7    4 0.05884430
+12 Prevotella intermedia             Protein degradation    6    8 0.01652247
+15 Prevotella intermedia       Transcriptional regulator    6    8 0.07418132
+10 Prevotella intermedia               General metabolic    6    8 0.37836195
+14 Prevotella intermedia        Sugar lactone hydrolysis    6    8 0.08290871
+8  Prevotella intermedia            Fatty acid synthesis    6    8 0.02320567
+9  Prevotella intermedia        Formylglycine generation    6    8 0.03412073
+11 Prevotella intermedia               Glycosyl transfer    6    8 0.10272524
+6  Prevotella intermedia            Anaerobic metabolism    6    8 0.12157997
+7  Prevotella intermedia               Chitin hydrolysis    6    8 0.04306562
+13 Prevotella intermedia             Signal transduction    6    8 0.12332832
+       mean_Pd  median_HC  median_Pd mean_difference median_difference
+1  0.033960257 0.02565573 0.04379562    -0.001138427      0.0181398907
+2  0.058168199 0.05224409 0.05882353     0.005999135      0.0065794429
+3  0.592062845 0.61465350 0.55357143     0.056308371     -0.0610820751
+4  0.267244047 0.27027681 0.24817518    -0.066123746     -0.0221016274
+5  0.048564651 0.04183007 0.04395604     0.004954669      0.0021259786
+17 0.002309469 0.02958580 0.00000000    -0.045485470     -0.0295857988
+22 0.056455018 0.31932773 0.06441119    -0.231033716     -0.2549165405
+20 0.014615480 0.04733728 0.01883835    -0.030062096     -0.0284989271
+19 0.349811220 0.08516678 0.16342760     0.221239715      0.0782608154
+23 0.427779480 0.29035938 0.55148372     0.085256525      0.2611243409
+16 0.028019811 0.02521008 0.03252865     0.002155298      0.0073185665
+18 0.052783561 0.06315789 0.03503421    -0.011451915     -0.0281236885
+21 0.068225961 0.05415162 0.05328792     0.009381659     -0.0008637084
+12 0.101151543 0.00900998 0.10003881     0.084629071      0.0910288282
+15 0.048837197 0.06391770 0.05033633    -0.025344128     -0.0135813658
+10 0.297289437 0.37227055 0.29432668    -0.081072511     -0.0779438789
+14 0.060738861 0.08730633 0.06107622    -0.022169848     -0.0262301092
+8  0.031409466 0.02346630 0.03008976     0.008203799      0.0066234685
+9  0.026103052 0.03291888 0.02049729    -0.008017679     -0.0124215828
+11 0.073370786 0.09017642 0.06879007    -0.029354454     -0.0213863433
+6  0.122600634 0.10937688 0.12214955     0.001020667      0.0127726669
+7  0.034208523 0.03994108 0.03607032    -0.008857100     -0.0038707581
+13 0.204290501 0.13214438 0.12249457     0.080962182     -0.0096498121
+      p_value       FDR significant_FDR_0.05
+1  0.94157276 1.0000000                FALSE
+2  0.71439304 1.0000000                FALSE
+3  0.82620020 1.0000000                FALSE
+4  0.51006753 1.0000000                FALSE
+5  1.00000000 1.0000000                FALSE
+17 0.03335995 0.1334398                FALSE
+22 0.02975807 0.1334398                FALSE
+20 0.15637572 0.4170019                FALSE
+19 0.21930265 0.4386053                FALSE
+23 0.39509158 0.6321465                FALSE
+16 0.77681400 0.8877874                FALSE
+18 0.77681400 0.8877874                FALSE
+21 0.92471904 0.9247190                FALSE
+12 0.01182114 0.1182114                FALSE
+15 0.08136113 0.4068056                FALSE
+10 0.13763826 0.4587942                FALSE
+14 0.22003136 0.5500784                FALSE
+8  0.47767502 0.8645425                FALSE
+9  0.60517976 0.8645425                FALSE
+11 0.56127584 0.8645425                FALSE
+6  0.94853252 0.9485325                FALSE
+7  0.94853252 0.9485325                FALSE
+13 0.94853252 0.9485325                FALSE

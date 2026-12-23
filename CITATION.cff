@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this analysis code, please cite the associated paper and this repository."
+title: "Subgingival Microbiome Single-Cell Reanalysis: single-cell microbiome reanalysis of Neisseria elongata"
+abstract: "Reproducible code and results for an independent secondary analysis of the subgingival microbiome single-cell dataset reported by Ding et al. (2026), focusing on Neisseria elongata subcluster proportions and COG pseudobulk differential expression. Original study DOI: 10.1016/j.chom.2026.01.017."
+type: software
+version: 1.0.0
+date-released: 2026-12-23
+url: "https://github.com/zhaoya0929/Subgingival-Microbiome-Single-Cell-Reanalysis"
+license: MIT
+authors:
+  - name: "Subgingival Microbiome Single-Cell Reanalysis Authors"
+keywords:
+  - single-cell microbiome
+  - Neisseria elongata
+  - Seurat
+  - COG
+  - pseudobulk
+  - edgeR
+  - reproducibility

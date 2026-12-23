@@ -1,0 +1,80 @@
+"orig.ident","group","celltype_sub","n_cells","total_cells","proportion"
+"HC1","HC","Twitching motility",162,277,0.584837545126354
+"HC1","HC","Translation regulation",51,277,0.184115523465704
+"HC1","HC","Nicotinamide metabolism",13,277,0.0469314079422383
+"HC1","HC","Cell adhesion",1,277,0.0036101083032491
+"HC1","HC","Signal transduction",15,277,0.0541516245487365
+"HC1","HC","Binding-effector",12,277,0.0433212996389892
+"HC1","HC","Polysaccharides degradation",12,277,0.0433212996389892
+"HC1","HC","Antioxidant defense",11,277,0.0397111913357401
+"HC2","HC","Twitching motility",19,95,0.2
+"HC2","HC","Translation regulation",45,95,0.473684210526316
+"HC2","HC","Nicotinamide metabolism",5,95,0.0526315789473684
+"HC2","HC","Cell adhesion",6,95,0.0631578947368421
+"HC2","HC","Signal transduction",9,95,0.0947368421052632
+"HC2","HC","Binding-effector",1,95,0.0105263157894737
+"HC2","HC","Polysaccharides degradation",8,95,0.0842105263157895
+"HC2","HC","Antioxidant defense",2,95,0.0210526315789474
+"HC3","HC","Twitching motility",509,1753,0.290359383913292
+"HC3","HC","Translation regulation",688,1753,0.392470051340559
+"HC3","HC","Nicotinamide metabolism",55,1753,0.031374786081004
+"HC3","HC","Cell adhesion",277,1753,0.158014831717056
+"HC3","HC","Signal transduction",94,1753,0.0536223616657159
+"HC3","HC","Polysaccharides degradation",85,1753,0.0484883057615516
+"HC3","HC","Antioxidant defense",45,1753,0.0256702795208214
+"HC5","HC","Twitching motility",20,119,0.168067226890756
+"HC5","HC","Translation regulation",38,119,0.319327731092437
+"HC5","HC","Nicotinamide metabolism",25,119,0.210084033613445
+"HC5","HC","Cell adhesion",14,119,0.117647058823529
+"HC5","HC","Signal transduction",5,119,0.0420168067226891
+"HC5","HC","Binding-effector",12,119,0.100840336134454
+"HC5","HC","Polysaccharides degradation",2,119,0.0168067226890756
+"HC5","HC","Antioxidant defense",3,119,0.0252100840336134
+"HC6","HC","Twitching motility",213,512,0.416015625
+"HC6","HC","Translation regulation",35,512,0.068359375
+"HC6","HC","Nicotinamide metabolism",182,512,0.35546875
+"HC6","HC","Cell adhesion",12,512,0.0234375
+"HC6","HC","Signal transduction",41,512,0.080078125
+"HC6","HC","Binding-effector",5,512,0.009765625
+"HC6","HC","Polysaccharides degradation",7,512,0.013671875
+"HC6","HC","Antioxidant defense",17,512,0.033203125
+"HC7","HC","Twitching motility",240,1409,0.170333569907736
+"HC7","HC","Translation regulation",626,1409,0.444286728176011
+"HC7","HC","Nicotinamide metabolism",120,1409,0.085166784953868
+"HC7","HC","Cell adhesion",18,1409,0.0127750177430802
+"HC7","HC","Signal transduction",98,1409,0.0695528743789922
+"HC7","HC","Binding-effector",198,1409,0.140525195173882
+"HC7","HC","Polysaccharides degradation",83,1409,0.0589070262597587
+"HC7","HC","Antioxidant defense",26,1409,0.0184528034066714
+"HC8","HC","Twitching motility",96,169,0.568047337278107
+"HC8","HC","Translation regulation",22,169,0.130177514792899
+"HC8","HC","Nicotinamide metabolism",20,169,0.118343195266272
+"HC8","HC","Cell adhesion",12,169,0.0710059171597633
+"HC8","HC","Signal transduction",3,169,0.0177514792899408
+"HC8","HC","Binding-effector",5,169,0.029585798816568
+"HC8","HC","Polysaccharides degradation",8,169,0.0473372781065089
+"HC8","HC","Antioxidant defense",3,169,0.0177514792899408
+"Pd1","Pd","Twitching motility",257,433,0.593533487297921
+"Pd1","Pd","Translation regulation",42,433,0.0969976905311778
+"Pd1","Pd","Nicotinamide metabolism",68,433,0.157043879907621
+"Pd1","Pd","Cell adhesion",14,433,0.0323325635103926
+"Pd1","Pd","Signal transduction",19,433,0.0438799076212471
+"Pd1","Pd","Binding-effector",4,433,0.0092378752886836
+"Pd1","Pd","Polysaccharides degradation",9,433,0.0207852193995381
+"Pd1","Pd","Antioxidant defense",20,433,0.046189376443418
+"Pd2","Pd","Twitching motility",27,53,0.509433962264151
+"Pd2","Pd","Translation regulation",5,53,0.0943396226415094
+"Pd2","Pd","Nicotinamide metabolism",9,53,0.169811320754717
+"Pd2","Pd","Cell adhesion",2,53,0.0377358490566038
+"Pd2","Pd","Signal transduction",8,53,0.150943396226415
+"Pd2","Pd","Polysaccharides degradation",1,53,0.0188679245283019
+"Pd2","Pd","Antioxidant defense",1,53,0.0188679245283019
+"Pd3","Pd","Twitching motility",194,319,0.608150470219436
+"Pd3","Pd","Translation regulation",11,319,0.0344827586206897
+"Pd3","Pd","Nicotinamide metabolism",28,319,0.0877742946708464
+"Pd3","Pd","Cell adhesion",45,319,0.141065830721003
+"Pd3","Pd","Signal transduction",20,319,0.0626959247648903
+"Pd3","Pd","Polysaccharides degradation",6,319,0.0188087774294671
+"Pd3","Pd","Antioxidant defense",15,319,0.0470219435736677
+"Pd8","Pd","Nicotinamide metabolism",64,65,0.984615384615385
+"Pd8","Pd","Signal transduction",1,65,0.0153846153846154

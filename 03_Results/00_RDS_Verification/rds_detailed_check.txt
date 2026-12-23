@@ -1,0 +1,108 @@
+========== N.elongata.rds content verification report ==========
+Run time: 2026-12-22 18:23:30 
+R version: R version 4.6.2 (2026-10-29 ucrt) 
+
+########## Part 1: user-supplied code ##########
+
+> library(Seurat)
+> nelongata <- readRDS("<DATA_DIR>/N.elongata.rds")
+
+> class(nelongata)
+[1] "Seurat"
+attr(,"package")
+[1] "SeuratObject"
+
+> object.size(nelongata) / 1024^3   # unit: GB
+0.3683521 GB
+
+> dim(nelongata)
+[1] 4794 5204
+
+> Assays(nelongata)
+[1] "RNA" "SCT"
+
+> colnames(nelongata@meta.data)
+ [1] "orig.ident"       "nCount_RNA"       "nFeature_RNA"     "species_info"    
+ [5] "group"            "nCount_SCT"       "nFeature_SCT"     "SCT_snn_res.0.4" 
+ [9] "seurat_clusters"  "BC"               "celltype"         "SCT_snn_res.0.35"
+[13] "celltype_sub"    
+
+> table(nelongata$orig.ident)
+
+ HC1  HC2  HC3  HC4  HC5  HC6  HC7  HC8  Pd1  Pd2  Pd3  Pd4  Pd5  Pd6  Pd7  Pd8 
+ 277   95 1753    0  119  512 1409  169  433   53  319    0    0    0    0   65 
+
+> table(nelongata$celltype_sub)
+
+         Twitching motility      Translation regulation 
+                       1737                        1563 
+    Nicotinamide metabolism               Cell adhesion 
+                        589                         401 
+        Signal transduction            Binding-effector 
+                        313                         237 
+Polysaccharides degradation         Antioxidant defense 
+                        221                         143 
+
+
+########## Part 2: five key checks ##########
+
+[Check 1] Is an RNA assay stored?
+  Assays(): RNA, SCT 
+  RNA assay present: Yes ✓ 
+  SCT assay present: Yes ✓ 
+
+[Check 2] Does the RNA assay contain raw counts?
+  RNA layers: counts, data, scale.data 
+  counts layer present: Yes ✓ 
+  counts matrix class: dgCMatrix 
+  counts matrix dimensions: 4794 x 5204 
+  non-zero elements in counts: 718,494 
+  sum of counts: 1,208,496 
+  first 5 gene names: PorA, PorA-1, PorA-2, cfpA, VapC 
+  SCT layers: counts, data, scale.data 
+
+[Check 3] Are all 16 samples retained (orig.ident)?
+  total orig.ident labels: 11 
+  samples with cells: 11 
+  samples and cell counts:
+
+ HC1  HC2  HC3  HC4  HC5  HC6  HC7  HC8  Pd1  Pd2  Pd3  Pd4  Pd5  Pd6  Pd7  Pd8 
+ 277   95 1753    0  119  512 1409  169  433   53  319    0    0    0    0   65 
+  group:
+
+  HC   Pd 
+4334  870 
+  Note: although there are 16 labels, some samples have zero cells
+
+[Check 4] Are complete cell subcluster annotations present?
+  cells with non-empty celltype_sub: 5204 / 5204 
+  celltype_sub categories: 8 
+
+         Twitching motility      Translation regulation 
+                       1737                        1563 
+    Nicotinamide metabolism               Cell adhesion 
+                        589                         401 
+        Signal transduction            Binding-effector 
+                        313                         237 
+Polysaccharides degradation         Antioxidant defense 
+                        221                         143 
+  celltype (coarser annotation) categories: 8 
+
+    Polysaccharide degradation cells      C4-dicarboxylate anaerobe cells 
+                                  37                                   18 
+Anaerobic ferredoxin-utilizing cells          Agmatine biosynthesis cells 
+                                  49                                   56 
+                  Transposase+ cells                       Adhesive cells 
+                                 130                                 4864 
+                   NorM efflux cells      Outer membrane biogenesis cells 
+                                  23                                   27 
+
+[Check 5] Is there a unique barcode per cell?
+  total cells: 5204 
+  unique barcodes: 5204 
+  duplicated barcodes present?: No ✓ 
+  first 5 barcodes: HC1_AACCGCGACCCAATCGGCAG, HC1_AACCGGATGAGGCAGGATAT, HC1_AACGAACCTAGTATCGCAGG, HC1_AACGACCTCACGCCTGCAGG, HC1_AACGACGAAGGCAGGGATAT 
+  last 5 barcodes: Pd8_GGTCCGACTGATTCAGCAACA, Pd8_GATGACAGAACGCAAGTAATA, Pd8_GTAATCAGTTCAGTTGGCAGC, Pd8_GGCAGATGGCCGCCTGCAACA, Pd8_TCAGTCCTAGGGTAAGCAGGA 
+  meta.data$BC exactly matches colnames: Yes ✓ 
+
+========== verification complete (object unchanged; no differential analysis performed) ==========
